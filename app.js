@@ -536,8 +536,8 @@
   };
 
   let coachProfile = {
-    name: "邹佳乐",
-    brand: "邹佳乐信息学竞赛训练营",
+    name: "邹老师",
+    brand: "知构信息学竞赛训练营",
     title: "信息学奥赛 / CSP-J/S / GESP / USACO 教练",
     photo: "assets/coach-photo.jpeg",
     phone: "15707386646",
@@ -1272,10 +1272,10 @@
     return `
       <header class="site-header">
         <div class="header-inner">
-          <a class="brand" href="#/home" aria-label="邹佳乐信息学竞赛训练营首页">
+          <a class="brand" href="#/home" aria-label="知构首页">
             <span class="brand-mark">OJ</span>
             <span>
-              <strong>邹佳乐 OJ</strong>
+              <strong>知构 OJ</strong>
               <small>CSP / GESP / USACO</small>
             </span>
           </a>
@@ -1307,7 +1307,7 @@
       </header>
       <main class="page-shell">${pageHtml}</main>
       <footer class="site-footer">
-        <span>邹佳乐信息学竞赛训练营 · OJ 静态演示版</span>
+        <span>知构 · OJ 静态演示版</span>
         <span>宣传展示、教学规划、题单训练和本地评测合并在同一套前端中</span>
       </footer>
       ${renderLoginModal()}
