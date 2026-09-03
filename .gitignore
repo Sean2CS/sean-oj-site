@@ -1,0 +1,9 @@
+deploy-static.zip
+jzgai-recovered-*.zip
+*.doc
+*.docx
+__pycache__/
+*.pyc
+.tmp-*
+public-site/
+recovered-jzgai/
